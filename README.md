@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Ilyaas
+
+I'm a software engineer with experience in Java, Python, C++, and C#. I've also worked with Azure, Terraform, and automation at Export Development Canada.
+
+One project I'm proud of is **CU ARrival**, an augmented reality indoor navigation app I developed with my capstone team at Carleton University. Our project won first place in the popular vote.
+
+**CU ARrival:** [GitHub Repository](https://github.com/JalterCode/CU-ARival) | [Demo Video](https://www.youtube.com/watch?v=O81VTGpvLYU)
 
 <!--
 **ilyhus001/ilyhus001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
